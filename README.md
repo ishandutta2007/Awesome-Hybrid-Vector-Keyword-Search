@@ -1,6 +1,6 @@
 # Awesome-Hybrid-Vector-Keyword-Search
 
-# Top Hybrid Vector & Keyword Search Ecosystem
+## Top Hybrid Vector & Keyword Search Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Dense/Sparse Fusion, Reciprocal Rank Fusion & Self-Hosted Hybrid Search Engines*  
